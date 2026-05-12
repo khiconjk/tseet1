@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.khiconjk.v112apiaudit"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.khiconjk.v112apiaudit"
+        minSdk 23
+        targetSdk 28
+        versionCode 112
+        versionName "V112"
+    }
+}
